@@ -18613,5 +18613,78 @@
       }
     ],
     "error": null
+  },
+  {
+    "run_id": "20261211_183948",
+    "script": "collect",
+    "status": "success",
+    "started_at": "2026-12-11T18:39:48.501278",
+    "finished_at": "2026-12-11T18:39:51.946230",
+    "duration_seconds": 3.44,
+    "parameters": {
+      "cities": "Houston,TX",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "timezone": "America/Chicago",
+      "batch_size": 50,
+      "uszips": "uszips.csv",
+      "zip_traffic": null,
+      "out_dir": "data",
+      "out_prefix": "december_6"
+    },
+    "locations": {
+      "total_zip_centroids": 97,
+      "cities_found": [
+        "Houston,TX"
+      ],
+      "cities_skipped": []
+    },
+    "outputs": [
+      {
+        "type": "air_quality",
+        "file": "data/december_6_air_quality_hourly_20261211_183948.csv",
+        "row_count": 2328,
+        "size_bytes": 270604,
+        "variable_count": 11,
+        "variables": [
+          "us_aqi",
+          "pm10",
+          "pm2_5",
+          "carbon_monoxide",
+          "nitrogen_dioxide",
+          "sulphur_dioxide",
+          "ozone",
+          "uv_index_clear_sky",
+          "uv_index",
+          "dust",
+          "aerosol_optical_depth"
+        ],
+        "api_url": "https://air-quality-api.open-meteo.com/v1/air-quality",
+        "batch_size_used": 50
+      },
+      {
+        "type": "weather",
+        "file": "data/december_6_weather_hourly_20261211_183948.csv",
+        "row_count": 2328,
+        "size_bytes": 329006,
+        "variable_count": 11,
+        "variables": [
+          "temperature_2m",
+          "relative_humidity_2m",
+          "precipitation",
+          "wind_speed_10m",
+          "wind_speed_100m",
+          "wind_direction_10m",
+          "wind_direction_100m",
+          "wind_gusts_10m",
+          "shortwave_radiation",
+          "diffuse_radiation",
+          "cloud_cover"
+        ],
+        "api_url": "https://archive-api.open-meteo.com/v1/archive",
+        "batch_size_used": 50
+      }
+    ],
+    "error": null
   }
 ]
